@@ -1,0 +1,589 @@
+/* Basic reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #333;
+  line-height: 1.5;
+  background-color: #fffaf5;
+}
+
+/* Layout helpers */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  padding: 64px 0;
+  background-color: #fffaf5;
+}
+
+.section-light {
+  background-color: #ffffff;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #666;
+  max-width: 640px;
+  margin: 0 auto 32px;
+}
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #ffffff;
+  border-bottom: 1px solid #f2e4d9;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: 800;
+  color: #f57c2c;
+}
+
+/* Nav */
+.nav-menu {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  justify-content: space-between;
+  align-items: center;
+}
+.button-nav{
+  background-color: #f57c2c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.nav-menu a {
+  text-decoration: none;
+  color: #4a3b32;
+}
+
+.nav-menu a:hover {
+  color: #f57c2c;
+  
+}
+
+.start-cont {
+  background-image: "url('.images\empty-stomatology-orthodontist-bright-office-room-with-nobody-it 1.png')";
+  height: 40px;
+  width: 100%;
+  background-size: cover;
+}
+
+/* Hero */
+.hero {
+  padding: 48px 0 56px;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-tagline {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #f57c2c;
+  margin-bottom: 8px;
+}
+
+.hero-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hero-subtitle {
+  font-size: 14px;
+  color: #6c6057;
+  margin-bottom: 20px;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13px;
+}
+
+.hero-stats strong {
+  display: block;
+  font-size: 18px;
+}
+
+
+/* Hamburger button */
+.menu-btn {
+  display: none;
+  width: 28px;
+  height: 22px;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.menu-btn span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: #333;
+  border-radius: 999px;
+  transition: all 0.3s ease;
+  transform-origin: center;
+}
+
+.menu-btn span + span {
+  margin-top: 5px;
+}
+
+.menu-btn.open span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.menu-btn.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-btn.open span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: #f06c24;
+  color: #fff;
+  border-color: #f06c24;
+}
+
+.btn-primary:hover {
+  background: #d55a1d;
+}
+
+.btn-secondary {
+  background: #fff7f0;
+  color: #f06c24;
+  border-color: #f06c24;
+}
+
+.btn-secondary:hover {
+  background: #ffe4c9;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #f06c24;
+  border-color: #f06c24;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* Hero */
+.hero {
+  padding-top: 80px;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-tagline {
+  color: #f06c24;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.hero-title {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.hero-subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.stat-item strong {
+  display: block;
+  font-size: 18px;
+}
+
+.stat-item span {
+  font-size: 12px;
+  color: #777;
+}
+
+/* Hero form card */
+.hero-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.hero-card h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.hero-card p {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.hero-form label {
+  display: block;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.hero-form input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 4px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+}
+
+/* Cards / grids */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.card-list {
+  list-style: disc;
+  padding-left: 18px;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.price {
+  font-weight: 700;
+  color: #222;
+}
+
+/* Mini cards (locations) */
+.card.mini {
+  text-align: left;
+  padding: 16px;
+}
+
+/* Smiles row */
+.smiles-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.smile-card {
+  text-align: center;
+}
+
+.smile-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+/* Two-column section */
+.two-column {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.icon-list {
+  list-style: none;
+  margin-top: 16px;
+}
+
+.icon-list li {
+  padding-left: 20px;
+  position: relative;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.icon-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  font-size: 12px;
+  color: #0bbf6b;
+}
+
+.image-panel img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+/* Locations gallery */
+.clinic-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.clinic-gallery img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* FAQ */
+.faq-list {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.faq-item + .faq-item {
+  margin-top: 12px;
+}
+
+.faq-question {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  padding: 12px 16px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.faq-icon {
+  font-size: 18px;
+  color: #777;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 0 0 12px 12px;
+  border: 1px solid #eee;
+  border-top: none;
+  transition: max-height 0.25s ease;
+}
+
+.faq-answer p {
+  padding: 10px 16px 14px;
+  font-size: 13px;
+  color: #555;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px;
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* Footer */
+.footer {
+  background: #3a1f14;
+  color: #fff7f0;
+  padding: 24px 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #ffe0c4;
+  text-decoration: none;
+  font-size: 13px;
+  margin-left: 16px;
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+  .hero-inner,
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .smiles-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .clinic-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    position: fixed;
+    inset: 64px 0 auto 0;
+    background: #ffffff;
+    flex-direction: column;
+    padding: 16px 20px 24px;
+    gap: 16px;
+    transform: translateY(-120%);
+    transition: transform 0.3s ease;
+  }
+
+  .nav-menu.show {
+    transform: translateY(0);
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero {
+    padding-top: 72px;
+  }
+
+  .smiles-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .clinic-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-links a {
+    margin-left: 0;
+    margin-right: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 24px;
+  }
+
+  .section {
+    padding: 48px 0;
+  }
+
+  .smiles-row {
+    grid-template-columns: 1fr;
+  }
+}
