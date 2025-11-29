@@ -1,2 +1,1 @@
-# clove-dental
-Responsive dental clinic landing page built from a Figma design using HTML, CSS, and vanilla JavaScript.
+This project is a pixel‑perfect, responsive landing page for a dental clinic, converted from a Figma assignment. It uses only HTML, CSS, and vanilla JavaScript, with a mobile‑friendly layout, interactive navigation, FAQ accordion, and smooth scrolling. Deployed on GitHub Pages for easy sharing and review.
